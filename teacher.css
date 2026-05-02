@@ -1,0 +1,72 @@
+#btnTask{
+    border-color: rgb(255, 0, 230);
+    border-radius: 8px;
+    font-size: 15px;
+    padding: 8px 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.btnBack{
+    border-color: rgb(255, 0, 230);
+    border-radius: 8px;
+    font-size: 15px;
+    padding: 8px 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#btnBackToList{
+    border-color: rgb(255, 0, 230);
+    border-radius: 8px;
+    font-size: 15px;
+    padding: 8px 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top: 10px;
+}
+
+#btnCreate{
+    border-color: rgb(255, 0, 230);
+    border-radius: 8px;
+    font-size: 15px;
+    padding: 8px 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#uploadSolution{
+    border-color: rgb(255, 0, 230);
+    border-radius: 8px;
+    font-size: 15px;
+    padding: 8px 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#taskFile{
+    border-color: rgb(255, 0, 230);
+    border-radius: 8px;
+    font-size: 15px;
+    padding: 8px 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#exitBtn{
+    color: rgb(255, 0, 230);
+    border-color: rgb(255, 0, 230);
+    border-radius: 8px;
+    font-size: 15px;
+    padding: 8px 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#btnAllTask{
+    border-color: rgb(255, 0, 230);
+    border-radius: 8px;
+    font-size: 15px;
+    padding: 8px 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#btnSubmitSolution{
+    border-color: rgb(255, 0, 230);
+    border-radius: 8px;
+    font-size: 15px;
+    padding: 8px 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}

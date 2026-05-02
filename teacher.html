@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Страница студента</title>
+        <link rel = "stylesheet" href = "teacher.css">
+        <link rel="icon" href="favicon.png" type="image/png">
+    </head>
+<body>
+    <h2>Здесь вы можете выполнить задания по матану</h2>
+    <button id = 'exitBtn'>Выйти из приложения</button>
+
+    <div id="screen1" style = "display: block;">
+        <h2>Главное меню</h2>
+        <button id="btnAllTask">Мои задания</button>
+        </div>
+    </div>
+
+    <div id="screen2" style="display: none;"> <!--список НЕ выполненных заданий-->
+        <button id="btnBackToList" class="btn btn-back">Назад к списку</button>
+        <div class='uploadArea'>
+            <h2>Загрузить решение</h2>
+            <div id="currentTaskInfo"></div>
+            <div>
+                <label><strong>Файл с решением (JPEG):</strong></label>
+                <input type="file" id="solutionFile" accept = '.jpg, .jpeg'>
+                <button id="btnSubmitSolution">Отправить решение</button>
+                <div id="uploadStatus"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="screen3" style="display: none;">
+        <h2>Мои задания</h2>
+        <div id="tasksContainer">
+        </div>
+        <button class="btnBack">Назад</button>
+    </div> 
+
+    <script src = 'teacher.js'></script>
+</body>
+</html>

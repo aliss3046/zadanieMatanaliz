@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Страница админа</title>
+        <link rel = "stylesheet" href = "admin.css">
+        <link rel="icon" href="favicon.png" type="image/png">
+    </head>
+<body>
+    <h2>Создание учетной записи преподавателя</h2>
+    <form id = 'authForm'>
+        <input type = 'email' id = 'teacherEmail' placeholder="Логин преподавателя">
+        <input type = "password" id = 'passwordTeacher' placeholder="Пароль преподавателя">
+        <button id = 'createTeacherBtn'>Создать учетную запись преподавателя</button>
+    </form>
+
+    <h2>Удаление учетной записи</h2>
+    <form id = "deleteForm">
+        <input type = 'email' id = 'deleteEmail' placeholder="Логин">
+        <button id = "deleteBtn">Удалить учетную запись</button>
+    </form>
+
+        <button id = 'exitBtn'>Выйти из приложения</button>
+
+    <script src="admin.js"></script>    
+</body>
+</html>

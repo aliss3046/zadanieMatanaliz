@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Страница студента</title>
+        <link rel = "stylesheet" href = "student.css">
+        <link rel="icon" href="favicon.png" type="image/png">
+    </head>
+<body>
+    <h2>Здесь вы можете заказать выполнения заданий по матану</h2>
+    <button id = 'exitBtn'>Выйти из приложения</button>
+
+    <div id="screen1" style = "display: block;">
+        <h2>Главное меню</h2>
+        <button id='btnCreate'>Создать задание</button>
+        <button id="btnTask">Мои задания</button>
+    </div>
+
+    <div id="screen2" style="display: none;">
+        <h2>Загрузить задание</h2>
+        <input type="file" id="taskFile" class = 'taskFile' accept=".jpg, .jpeg">
+        <button id ='uploadTask'>Отправить задание</button>
+        <button class="btnBack">Назад</button>
+    </div>
+
+    <div id = 'screen3' style="display: none;">
+        <h2>Мои задания</h2>
+        <div id="tasksContainer"></div>
+        <button class="btnBack">Назад</button>
+    </div>
+    <script src = 'student.js'></script>
+</body>
+</html>
